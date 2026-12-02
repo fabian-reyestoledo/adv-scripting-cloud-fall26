@@ -9,6 +9,7 @@ dependencies = [
     "azure-mgmt-compute>=39.0.0",
     "azure-mgmt-network>=33.1.0",
     "azure-mgmt-resource>=26.0.0",
+    "azure-mgmt-web>=11.0.1",
 ]
 
 [project.scripts]
