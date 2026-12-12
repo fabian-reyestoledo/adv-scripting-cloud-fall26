@@ -1,7 +1,7 @@
 [project]
 name = "week15"
 version = "0.1.0"
-description = "Add your description here"
+description = "EC2 security group auditing: detect and revoke SSH rules open to 0.0.0.0/0"
 readme = "README.md"
 authors = [
     { name = "Fabian Reyes Toledo", email = "reyestoledo.fabian@gmail.com" }
