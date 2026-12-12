@@ -1,0 +1,19 @@
+[project]
+name = "week15"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Fabian Reyes Toledo", email = "reyestoledo.fabian@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "boto3>=1.44.23",
+]
+
+[project.scripts]
+week15 = "week15:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
